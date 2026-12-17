@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010406-AA2C-ErdosPachOddDimensionUnitDistanceSecondOrderBounds",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c6c717a4e2f5c218fe12a7c0cc218e3f818f710ede94c73877a34c01499acdd4",
+      "source": {
+        "revision": "ee15a506b448cc36169d852199af9930ee0ccf10",
+        "path": "README.md",
+        "sha256": "153487585e20da7c1e591b3fb9ee1db055164e0f84b6602813ee3ba056d9ac2e",
+        "authors": [
+          "Paul Erdős",
+          "János Pach"
+        ],
+        "locator": "Section 1.1, printed p. 2, the displayed second-order estimate for odd dimensions and the following proof summary",
+        "prior_credit": "Erdős and Pach establish the two-sided second-order term. Swanepoel reports the spherical construction for the lower bound and the stability and incidence inputs for the upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every odd integer $d\\ge5$, put $p=\\lfloor d/2\\rfloor$. There are constants $c_1,c_2>0$ depending on $d$ such that, for all sufficiently large $n$, $$\\frac{p-1}{2p}n^2+c_1n^{4/3}\\le f_d(n)\\le\\frac{p-1}{2p}n^2+c_2n^{4/3}.$$",
+          "title": "Erdős–Pach second-order bounds for unit distances in odd dimensions",
+          "value": "The target makes both positive correction constants and the dimension-dependent size threshold explicit."
+        },
+        "zh": {
+          "statement": "对每个奇整数 $d\\ge5$，令 $p=\\lfloor d/2\\rfloor$。存在可依赖于 $d$ 的常数 $c_1,c_2>0$，使得对所有充分大的 $n$，都有 $$\\frac{p-1}{2p}n^2+c_1n^{4/3}\\le f_d(n)\\le\\frac{p-1}{2p}n^2+c_2n^{4/3}$$。",
+          "title": "奇数维空间中单位距离数的 Erdős–Pach 次阶双边估计",
+          "value": "目标明确写出两个正的修正常数以及可随维数变化的点数阈值。"
+        }
+      }
+    }
+  }
 }
